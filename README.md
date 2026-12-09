@@ -1,23 +1,19 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:512DA8,50:7B2FF7,100:00C9FF&height=220&section=header&text=Madhura%20Bhuvad&fontSize=55&fontColor=ffffff&fontAlignY=40&desc=Python%20%7C%20AI%2FML%20%7C%20Data%20Science&descSize=20&descColor=ffffff&descAlignY=65" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:512DA8,50:7B2FF7,100:00C9FF&height=210&section=header&text=Madhura%20Bhuvad&fontSize=55&fontColor=ffffff&fontAlignY=40&desc=Python%20%7C%20AI%2FML%20%7C%20Data%20Science&descSize=20&descColor=ffffff&descAlignY=65" width="100%"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=650&lines=Hello%2C+Welcome+to+my+GitHub!+%F0%9F%91%8B;Building+Intelligent+AI+Solutions+%F0%9F%A4%96;Turning+Ideas+into+Real+World+Projects+%F0%9F%9A%80;Always+Learning+%7C+Always+Building+%E2%9C%A8" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub!+%F0%9F%91%8B;Building+AI-powered+applications+%F0%9F%A4%96;Exploring+Data+%7C+ML+%7C+Deep+Learning;Learn.+Build.+Innovate.+%E2%9C%A8"/>
 
 <br/><br/>
 
-<a href="https://madhurabhuvad.vercel.app/">
-<img src="https://img.shields.io/badge/PORTFOLIO-7B2FF7?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-<a href="https://linkedin.com/in/madhura-bhuvad">
-<img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:bhuvadmadhura982@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+<a href="https://madhurabhuvad.vercel.app/">🌐 Portfolio</a>
+&nbsp; • &nbsp;
+<a href="https://github.com/madhuraaB">🐙 GitHub</a>
+&nbsp; • &nbsp;
+<a href="https://linkedin.com/in/madhura-bhuvad">💼 LinkedIn</a>
 
 </div>
 
@@ -25,16 +21,21 @@
 
 ## 👩‍💻 About Me
 
-<img align="right" width="130" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+<div align="center">
 
-- 🎓 Final-year Information Technology student.
-- 🤖 Passionate about Artificial Intelligence and Machine Learning.
-- 💻 Building Python-based AI/ML applications.
-- 🚀 Currently working as an AI/ML Engineer Intern at InnovateHive.
-- 🧠 Exploring Generative AI, LLMs, Prompt Engineering and RAG.
-- ✨ Interested in turning innovative ideas into practical solutions.
+**Curiosity-led. Data-focused. Always learning.**
 
-<br clear="right"/>
+</div>
+
+I'm a final-year B.Tech Information Technology student with a strong interest in **Data Science, Machine Learning, and Python-based development**.
+
+I enjoy exploring data, discovering patterns, building predictive models, and developing practical AI-powered applications.
+
+- 🎓 B.Tech Information Technology — Pillai College of Engineering.
+- 🤖 AI/ML Engineer Intern at InnovateHive.
+- 💻 Interested in Machine Learning, Deep Learning and Computer Vision.
+- 🧠 Exploring Generative AI, LLMs and RAG.
+- 🚀 Passionate about learning new technologies and building real-world solutions.
 
 ---
 
@@ -44,23 +45,27 @@
 
 ### 💻 Programming Languages
 
-<img src="https://skillicons.dev/icons?i=python,java,mysql&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,java,js&theme=dark"/>
 
-### 🤖 AI, Machine Learning & Data Science
+### 🤖 Data Science & Machine Learning
 
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
-<img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white"/>
-<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
+<img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white"/>
 
 ### 👁️ Computer Vision & APIs
 
-<img src="https://skillicons.dev/icons?i=opencv,fastapi,flask&theme=dark" />
+<img src="https://skillicons.dev/icons?i=opencv,fastapi,flask&theme=dark"/>
 
-### 🌐 Development & Tools
+### 🌐 Development
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,git,github,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=react,html,css,git,github,vscode&theme=dark"/>
+
+### 🗄️ Databases & Tools
+
+<img src="https://skillicons.dev/icons?i=mysql,sqlite,mongodb,jupyter&theme=dark"/>
 
 </div>
 
@@ -78,12 +83,12 @@
 
 AI-powered Indian food recognition and nutrition analysis application.
 
-**Key Features**
+**Highlights**
 - Recognizes 20 Indian food categories.
-- Provides nutritional information.
-- MobileNetV2 transfer learning.
+- Provides nutritional information and health insights.
+- Uses MobileNetV2 transfer learning.
 
-**Tech Stack**
+**Technologies**
 
 `Python` `TensorFlow` `Keras` `FastAPI` `React`
 
@@ -94,14 +99,14 @@ AI-powered Indian food recognition and nutrition analysis application.
 
 <h3>📊 Student Performance Predictor</h3>
 
-Machine Learning application for predicting student examination scores.
+Machine Learning application to predict student examination scores.
 
-**Key Features**
+**Highlights**
 - Analyzed 6,607 student records.
-- Compared multiple ML algorithms.
+- Compared multiple regression models.
 - Random Forest model evaluation.
 
-**Tech Stack**
+**Technologies**
 
 `Python` `Pandas` `NumPy` `Scikit-learn` `Streamlit`
 
@@ -117,12 +122,12 @@ Machine Learning application for predicting student examination scores.
 
 Personalized outfit recommendation system using computer vision.
 
-**Key Features**
+**Highlights**
 - Image processing and body landmark detection.
 - 4,000 generated training samples.
-- Random Forest-based recommendations.
+- ML-based outfit recommendations.
 
-**Tech Stack**
+**Technologies**
 
 `Python` `OpenCV` `MediaPipe` `Scikit-learn` `Flask`
 
@@ -135,20 +140,68 @@ Personalized outfit recommendation system using computer vision.
 
 Dark-pattern detection system focused on identifying deceptive website interfaces.
 
-**Key Features**
-- Detects deceptive UI patterns.
+**Highlights**
+- Identifies deceptive interface patterns.
 - Explores computer vision-based detection.
-- Uses multiple AI/ML approaches.
+- Focuses on digital transparency.
 
-**Tech Stack**
+**Technologies**
 
-`Python` `YOLO` `Computer Vision` `NLP` `Deep Learning`
+`Python` `YOLO` `Computer Vision` `Deep Learning`
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3>💰 Trackify</h3>
+
+Android-based personal expense tracking application.
+
+**Highlights**
+- Records and manages personal expenses.
+- Stores expense data locally.
+- Provides an organized expense management interface.
+
+**Technologies**
+
+`Java` `Android Studio` `XML` `SQLite`
+
+<a href="https://github.com/madhuraaB/Trackify">🔗 GitHub Repository</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>✨ More Projects Coming Soon</h3>
+
+Continuously exploring new ideas and building applications across AI, Machine Learning and Data Science.
+
+**Currently exploring**
+
+`Generative AI` `LLMs` `RAG` `NLP`
 
 </td>
 </tr>
 </table>
 
 </div>
+
+---
+
+## 💼 Experience
+
+**AI/ML Engineer Intern — InnovateHive**
+
+`December 2026 – Present`
+
+Working on AI/ML application development and exploring Python-based workflows and AI integration.
+
+**Data Analytics Intern — Cloud Counselage**
+
+`June 2026 – September 2026`
+
+Worked on data preparation, cleaning, exploratory analysis and insight generation using Python-based tools.
 
 ---
 
@@ -166,26 +219,28 @@ Dark-pattern detection system focused on identifying deceptive website interface
 
 ---
 
-## 🤝 Let's Connect!
+## 🤝 Let's Connect
 
 <div align="center">
 
-I'm always interested in learning, collaborating and building something meaningful.
+I'm always interested in learning, collaborating and building meaningful projects.
+
+<br/>
 
 <a href="https://linkedin.com/in/madhura-bhuvad">
-<img src="https://img.shields.io/badge/Let's_Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin&logoColor=white"/>
 </a>
-
-<a href="mailto:bhuvadmadhura982@gmail.com">
-<img src="https://img.shields.io/badge/Drop_Me_an_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+&nbsp;
+<a href="https://madhurabhuvad.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-Explore-8A2BE2?style=flat-square&logo=vercel&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-### 💜 Code. Learn. Build. Repeat.
+### 💜 Learn. Build. Innovate.
 
 *Thanks for visiting my GitHub profile!*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:512DA8,50:7B2FF7,100:00C9FF&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:512DA8,50:7B2FF7,100:00C9FF&height=110&section=footer" width="100%"/>
 
 </div>
